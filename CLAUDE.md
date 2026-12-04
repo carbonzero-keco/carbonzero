@@ -2,7 +2,7 @@
 
 온실가스감축인지 운영시스템(GBMS) SSL VPN 접속 신청 안내용 **정적 사이트**입니다.
 GitHub Pages(`main` 브랜치 루트)로 배포되며 빌드 과정이 없습니다. 빌드 도구·npm 의존성을 추가하지 마세요.
-배포 주소: https://gisunglee.github.io/gbms/
+배포 주소: https://carbonzero-keco.github.io/carbonzero/
 
 ## 구조 한눈에
 
@@ -79,6 +79,6 @@ node scripts/a11y.mjs           # axe-core 필요. 없으면 npm i -g axe-core �
 
 ## 배포·확인
 
-- `main`에 push하면 https://gisunglee.github.io/gbms/ 에 수 분 내 반영. 안 바뀌어 보이면 Ctrl+F5.
+- `main`에 push하면 https://carbonzero-keco.github.io/carbonzero/ 에 수 분 내 반영. 안 바뀌어 보이면 Ctrl+F5.
 - PR을 올리면 `.github/workflows/check.yml`이 `check.mjs`를 자동 실행한다.
 - 운영 개시 전 확정할 항목은 `docs/BACKLOG.md` "운영 개시 전 필수" 절 참고 (이메일 주소, 시안 문구 제거 등).

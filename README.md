@@ -1,6 +1,6 @@
 # 온실가스감축인지 운영시스템 접속(SSL VPN) 신청 안내 페이지
 
-GitHub Pages 배포용 정적 페이지입니다. 배포 주소: https://gisunglee.github.io/gbms/
+GitHub Pages 배포용 정적 페이지입니다. 배포 주소: https://carbonzero-keco.github.io/carbonzero/
 
 > 관리 작업(글 추가·검증·미리보기)은 `CLAUDE.md` 와 `scripts/` 를 참고하세요. 개선 과제는 `docs/BACKLOG.md` 에 있습니다.
 
